@@ -4,40 +4,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>孔维豪 (Kong Weihao) - Academic Profile</title>
+    <title>孔维豪 (Kong Weihao / Weihao Kong)</title>
 
     <meta name="google-site-verification" content="dov59sEQnU2JfM4NGHmjd7NFlE-A44QmDaHWOFFNqxs" />
+    <link rel="canonical" href="https://elexs126.github.io/">
     <meta name="description"
-        content="孔维豪 (Kong Weihao) — Research on embodied intelligence, cognitive architectures, RSI, and causal inference.">
-    <meta name="keywords" content="孔维豪, Kong Weihao, 具身智能, 认知模型, RSI, 因果推断, Embodied AI, Cognitive Modeling">
-    <meta name="author" content="孔维豪, Kong Weihao">
+        content="孔维豪 (Kong Weihao / Weihao Kong, Elexs126) — 西安建筑科技大学 (XAUAT) 本科生个人主页，关注具身智能与全尺寸人形机器人。">
+    <meta name="author" content="孔维豪, Kong Weihao, Weihao Kong">
+    <meta property="og:type" content="profile">
+    <meta property="og:url" content="https://elexs126.github.io/">
+    <meta property="og:title" content="孔维豪 (Kong Weihao / Weihao Kong)">
+    <meta property="og:description"
+        content="孔维豪 (Kong Weihao / Weihao Kong) — Xi'an University of Architecture and Technology (XAUAT). Personal Homepage.">
     <meta name="theme-color" content="#FAF9F6" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#0E1014" media="(prefers-color-scheme: dark)">
     <link rel="icon"
         href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2324456F'/%3E%3Ctext x='50%25' y='54%25' font-family='serif' font-size='36' font-weight='700' fill='%23fff' dominant-baseline='middle' text-anchor='middle'%3E孔%3C/text%3E%3C/svg%3E">
 
-    <!-- JSON-LD structured data -->
+    <!-- JSON-LD structured identity -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Kong Weihao",
-      "alternateName": "孔维豪",
+      "alternateName": ["孔维豪", "Weihao Kong", "Elexs126"],
       "url": "https://elexs126.github.io/",
       "sameAs": [
-        "https://github.com/elexs126",
-        "mailto:elexs126@gmail.com"
+        "https://github.com/elexs126"
       ],
-      "jobTitle": "Researcher in Embodied Intelligence",
-      "affiliation": "Xi'an University of Architecture and Technology"
+      "email": "mailto:elexs126@gmail.com",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Xi'an University of Architecture and Technology",
+        "alternateName": ["西安建筑科技大学", "西建大", "XAUAT"]
+      },
+      "knowsAbout": ["Embodied Intelligence", "Humanoid Robots", "Deep Reinforcement Learning", "具身智能", "人形机器人"]
     }
     </script>
 
-    <!-- 语言 / 主题预设（放在 head 中避免闪烁） -->
     <script>
         (function () {
             var d = document.documentElement;
-            d.classList.add('js');
             var l = localStorage.getItem('cv-lang');
             var zh = l ? l === 'zh' : (navigator.language || '').toLowerCase().indexOf('zh') === 0;
             d.classList.remove('is-en', 'is-zh');
@@ -52,16 +59,14 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Serif+SC:wght@500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Serif+SC:wght@500;600;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <style>
-        /* ================= Design Tokens ================= */
         :root {
             --bg: #FAF9F6;
             --bg-elev: #FFFFFF;
-            --bg-sunk: #F2F0EA;
             --ink: #17181C;
             --ink-2: #464851;
             --ink-3: #7B7D86;
@@ -69,17 +74,14 @@
             --line-2: #D9D5CA;
             --accent: #24456F;
             --accent-2: #4470AE;
-            --accent-soft: rgba(36, 69, 111, 0.07);
             --accent-ring: rgba(36, 69, 111, 0.22);
             --warm: #B8622F;
             --glow-1: rgba(68, 112, 174, 0.12);
             --glow-2: rgba(184, 98, 47, 0.07);
-            --header-bg: rgba(250, 249, 246, 0.72);
             --shadow-sm: 0 1px 2px rgba(20, 22, 30, 0.04);
-            --shadow-md: 0 18px 40px -20px rgba(22, 36, 66, 0.22), 0 2px 6px rgba(22, 36, 66, 0.04);
-            --radius: 16px;
-            --font-serif: 'Newsreader', 'Noto Serif SC', 'Songti SC', 'Source Han Serif SC', Georgia, serif;
-            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+            --shadow-md: 0 20px 44px -22px rgba(22, 36, 66, 0.18), 0 2px 8px rgba(22, 36, 66, 0.04);
+            --font-serif: 'Newsreader', 'Noto Serif SC', 'Songti SC', Georgia, serif;
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
             --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
             --ease: cubic-bezier(.2, .7, .2, 1);
         }
@@ -87,7 +89,6 @@
         [data-theme="dark"] {
             --bg: #0E1014;
             --bg-elev: #15181E;
-            --bg-sunk: #1A1E25;
             --ink: #ECEDF0;
             --ink-2: #B4B8C1;
             --ink-3: #7D828D;
@@ -95,35 +96,31 @@
             --line-2: #303541;
             --accent: #93B6EA;
             --accent-2: #C2D6F5;
-            --accent-soft: rgba(147, 182, 234, 0.09);
             --accent-ring: rgba(147, 182, 234, 0.28);
             --warm: #E8A275;
             --glow-1: rgba(80, 120, 200, 0.16);
             --glow-2: rgba(232, 162, 117, 0.06);
-            --header-bg: rgba(14, 16, 20, 0.7);
             --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
-            --shadow-md: 0 18px 40px -18px rgba(0, 0, 0, 0.6), 0 2px 6px rgba(0, 0, 0, 0.25);
+            --shadow-md: 0 20px 44px -20px rgba(0, 0, 0, 0.55), 0 2px 8px rgba(0, 0, 0, 0.25);
         }
 
-        /* ================= Base ================= */
         *, *::before, *::after { box-sizing: border-box; }
 
-        html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+        html.is-en .zh { display: none !important; }
+        html.is-zh .en { display: none !important; }
 
         body {
             margin: 0;
+            min-height: 100svh;
+            display: grid;
+            grid-template-rows: auto 1fr auto;
             font-family: var(--font-sans);
-            font-size: 16px;
-            line-height: 1.75;
             color: var(--ink);
             background: var(--bg);
             -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
-            text-rendering: optimizeLegibility;
             transition: background-color .35s ease, color .35s ease;
         }
 
-        /* 柔和背景光晕 + 细点阵 */
         body::before {
             content: "";
             position: fixed;
@@ -131,8 +128,8 @@
             z-index: -1;
             pointer-events: none;
             background:
-                radial-gradient(48rem 32rem at 88% -8%, var(--glow-1), transparent 60%),
-                radial-gradient(40rem 28rem at -10% 28%, var(--glow-2), transparent 60%);
+                radial-gradient(46rem 30rem at 86% -6%, var(--glow-1), transparent 60%),
+                radial-gradient(38rem 26rem at -8% 82%, var(--glow-2), transparent 60%);
         }
 
         body::after {
@@ -143,125 +140,24 @@
             pointer-events: none;
             background-image: radial-gradient(var(--line-2) 1px, transparent 1px);
             background-size: 26px 26px;
-            opacity: .35;
-            -webkit-mask-image: linear-gradient(to bottom, #000, transparent 55%);
-            mask-image: linear-gradient(to bottom, #000, transparent 55%);
+            opacity: .32;
+            -webkit-mask-image: radial-gradient(circle at 50% 45%, #000 10%, transparent 72%);
+            mask-image: radial-gradient(circle at 50% 45%, #000 10%, transparent 72%);
         }
 
-        ::selection { background: var(--accent); color: var(--bg); }
-
-        a { color: inherit; }
-
-        h1, h2, h3, h4 {
-            font-family: var(--font-serif);
-            font-weight: 500;
-            color: var(--ink);
-            margin: 0;
-            text-wrap: balance;
-        }
-
-        html.is-en .zh { display: none !important; }
-        html.is-zh .en { display: none !important; }
-
-        .container {
-            max-width: 860px;
-            margin: 0 auto;
-            padding: 0 28px;
-        }
-
-        /* ================= Header ================= */
-        .site-header {
-            position: sticky;
-            top: 0;
-            z-index: 50;
-            background: var(--header-bg);
-            -webkit-backdrop-filter: saturate(160%) blur(14px);
-            backdrop-filter: saturate(160%) blur(14px);
-            border-bottom: 1px solid transparent;
-            transition: border-color .3s ease, background-color .35s ease;
-        }
-
-        .site-header.scrolled { border-bottom-color: var(--line); }
-
-        .header-inner {
+        .top-controls {
             display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 20px;
-            height: 68px;
-        }
-
-        .logo {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            text-decoration: none;
-            font-family: var(--font-serif);
-            font-size: 1.18rem;
-            font-weight: 600;
-            letter-spacing: -0.01em;
-            white-space: nowrap;
-        }
-
-        .avatar {
-            position: relative;
-            width: 38px;
-            height: 38px;
-            border-radius: 50%;
-            overflow: hidden;
-            flex-shrink: 0;
-            display: grid;
-            place-items: center;
-            background: linear-gradient(135deg, var(--accent), var(--accent-2));
-            color: #fff;
-            font-family: 'Noto Serif SC', serif;
-            font-size: 1rem;
-            font-weight: 700;
-            box-shadow: 0 0 0 3px var(--bg), 0 0 0 4px var(--line-2);
-        }
-
-        [data-theme="dark"] .avatar { color: #0E1014; }
-
-        .avatar img {
-            position: absolute;
-            inset: 0;
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        .header-right {
-            display: flex;
-            align-items: center;
+            justify-content: flex-end;
             gap: 6px;
+            padding: 20px 28px 0;
         }
-
-        .main-nav {
-            display: flex;
-            gap: 2px;
-            margin-right: 10px;
-        }
-
-        .main-nav a {
-            position: relative;
-            text-decoration: none;
-            font-size: 0.88rem;
-            font-weight: 500;
-            color: var(--ink-3);
-            padding: 6px 12px;
-            border-radius: 999px;
-            transition: color .2s ease, background-color .2s ease;
-        }
-
-        .main-nav a:hover { color: var(--ink); background: var(--accent-soft); }
-        .main-nav a.active { color: var(--accent); background: var(--accent-soft); }
 
         .icon-btn {
             display: inline-grid;
             place-items: center;
             min-width: 36px;
             height: 36px;
-            padding: 0 10px;
+            padding: 0 11px;
             border-radius: 999px;
             border: 1px solid var(--line-2);
             background: var(--bg-elev);
@@ -277,111 +173,119 @@
         [data-theme="dark"] .theme-btn .fa-sun { display: inline; }
         [data-theme="dark"] .theme-btn .fa-moon { display: none; }
 
-        .vision-link {
+        main {
+            display: grid;
+            place-items: center;
+            padding: 32px 20px 48px;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 540px;
+            padding: 44px 40px 40px;
+            border-radius: 20px;
+            background: var(--bg-elev);
+            border: 1px solid var(--line);
+            box-shadow: var(--shadow-md);
+            text-align: center;
+        }
+
+        .avatar {
+            position: relative;
+            width: 64px;
+            height: 64px;
+            margin: 0 auto 22px;
+            border-radius: 50%;
+            overflow: hidden;
+            display: grid;
+            place-items: center;
+            background: linear-gradient(135deg, var(--accent), var(--accent-2));
+            color: #fff;
+            font-family: 'Noto Serif SC', serif;
+            font-size: 1.55rem;
+            font-weight: 700;
+            box-shadow: 0 0 0 4px var(--bg-elev), 0 0 0 5px var(--line-2);
+        }
+
+        [data-theme="dark"] .avatar { color: #0E1014; }
+
+        .avatar img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .status {
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            height: 36px;
-            padding: 0 16px;
-            margin-left: 4px;
+            padding: 5px 13px;
             border-radius: 999px;
-            background: var(--ink);
-            color: var(--bg);
-            text-decoration: none;
-            font-size: 0.82rem;
-            font-weight: 500;
-            white-space: nowrap;
-            transition: transform .2s var(--ease), box-shadow .2s ease;
-        }
-
-        .vision-link:hover { transform: translateY(-1px); box-shadow: var(--shadow-md); }
-        .vision-link i { font-size: 0.72rem; transition: transform .2s var(--ease); }
-        .vision-link:hover i { transform: translateX(3px); }
-
-        /* ================= Hero ================= */
-        .hero { padding: 88px 0 24px; }
-
-        .eyebrow {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            padding: 6px 14px 6px 10px;
-            border: 1px solid var(--line-2);
-            border-radius: 999px;
-            background: var(--bg-elev);
-            font-size: 0.8rem;
+            border: 1px solid var(--line);
+            background: var(--bg);
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            letter-spacing: 0.04em;
             color: var(--ink-2);
-            box-shadow: var(--shadow-sm);
-            margin-bottom: 28px;
+            margin-bottom: 20px;
         }
 
-        .pulse {
-            position: relative;
-            width: 8px;
-            height: 8px;
+        .dot {
+            width: 7px;
+            height: 7px;
             border-radius: 50%;
-            background: #3BA776;
-            flex-shrink: 0;
+            background: var(--warm);
         }
 
-        .pulse::after {
-            content: "";
-            position: absolute;
-            inset: 0;
-            border-radius: 50%;
-            background: inherit;
-            animation: pulse 2s ease-out infinite;
-        }
-
-        .pulse.warm { background: var(--warm); }
-
-        @keyframes pulse {
-            0% { transform: scale(1); opacity: .6; }
-            100% { transform: scale(3); opacity: 0; }
-        }
-
-        .hero h1 {
-            font-size: clamp(2.3rem, 5.4vw, 3.6rem);
-            line-height: 1.08;
-            letter-spacing: -0.025em;
-            font-weight: 500;
-            margin-bottom: 26px;
-            max-width: 15em;
-        }
-
-        .hero h1 em {
-            font-style: italic;
-            background: linear-gradient(100deg, var(--accent) 10%, var(--accent-2) 90%);
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
-            padding-right: .06em;
-        }
-
-        html.is-zh .hero h1 {
-            font-family: 'Noto Serif SC', var(--font-serif);
+        h1 {
+            margin: 0 0 8px;
+            font-family: var(--font-serif);
+            font-size: clamp(2rem, 6vw, 2.5rem);
             font-weight: 600;
-            letter-spacing: 0.02em;
-            line-height: 1.3;
-            font-size: clamp(2rem, 4.6vw, 3rem);
+            line-height: 1.15;
+            letter-spacing: -0.02em;
         }
 
-        html.is-zh .hero h1 em {
-            font-style: normal;
+        html.is-zh h1 {
+            font-family: 'Noto Serif SC', var(--font-serif);
+            letter-spacing: 0.08em;
+            padding-left: 0.08em;
         }
 
-        .subtitle {
-            font-size: 1.08rem;
-            line-height: 1.75;
+        .aliases {
+            font-family: var(--font-mono);
+            font-size: 0.8rem;
+            color: var(--ink-3);
+            margin-bottom: 16px;
+        }
+
+        .affiliation {
+            font-size: 0.94rem;
+            font-weight: 500;
             color: var(--ink-2);
-            max-width: 40em;
-            margin: 0 0 32px;
+            margin: 0 0 22px;
         }
 
-        .subtitle b { color: var(--ink); font-weight: 600; }
+        .divider {
+            width: 48px;
+            height: 1px;
+            margin: 0 auto 22px;
+            background: var(--line-2);
+        }
 
-        .hero-actions {
+        .notice {
+            margin: 0 auto 28px;
+            max-width: 34ch;
+            font-size: 0.92rem;
+            line-height: 1.8;
+            color: var(--ink-3);
+        }
+
+        .actions {
             display: flex;
+            justify-content: center;
             flex-wrap: wrap;
             gap: 10px;
         }
@@ -389,21 +293,25 @@
         .btn {
             display: inline-flex;
             align-items: center;
-            gap: 9px;
-            height: 42px;
+            gap: 8px;
+            height: 40px;
             padding: 0 18px;
             border-radius: 999px;
-            text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: 500;
             border: 1px solid var(--line-2);
-            background: var(--bg-elev);
+            background: var(--bg);
             color: var(--ink);
+            text-decoration: none;
+            font-size: 0.86rem;
+            font-weight: 500;
             box-shadow: var(--shadow-sm);
-            transition: all .22s var(--ease);
+            transition: all .2s var(--ease);
         }
 
-        .btn:hover { transform: translateY(-2px); border-color: var(--accent-ring); color: var(--accent); box-shadow: var(--shadow-md); }
+        .btn:hover {
+            transform: translateY(-1px);
+            border-color: var(--accent-ring);
+            color: var(--accent);
+        }
 
         .btn-primary {
             background: var(--accent);
@@ -411,774 +319,68 @@
             color: var(--bg);
         }
 
-        .btn-primary:hover { color: var(--bg); border-color: var(--accent); filter: brightness(1.08); }
+        .btn-primary:hover { color: var(--bg); filter: brightness(1.08); }
 
-        /* ================= Research statement ================= */
-        .statement { margin-top: 64px; }
-
-        .lead-card {
-            position: relative;
-            padding: 34px 36px 30px;
-            border-radius: var(--radius);
-            background: var(--bg-elev);
-            border: 1px solid var(--line);
-            box-shadow: var(--shadow-sm);
-            overflow: hidden;
-        }
-
-        .lead-card::before {
-            content: "";
-            position: absolute;
-            left: 0;
-            top: 0;
-            bottom: 0;
-            width: 3px;
-            background: linear-gradient(to bottom, var(--accent), var(--accent-2));
-        }
-
-        .lead-card::after {
-            content: "\201C";
-            position: absolute;
-            right: 22px;
-            top: -18px;
-            font-family: var(--font-serif);
-            font-size: 9rem;
-            line-height: 1;
-            color: var(--accent);
-            opacity: .07;
-            pointer-events: none;
-        }
-
-        .label {
-            display: inline-block;
-            font-family: var(--font-mono);
-            font-size: 0.72rem;
-            font-weight: 500;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            color: var(--accent);
-            margin-bottom: 14px;
-        }
-
-        .lead-card p {
-            margin: 0;
-            font-family: var(--font-serif);
-            font-size: 1.15rem;
-            line-height: 1.75;
-            color: var(--ink-2);
-        }
-
-        .lead-card p + p { margin-top: 1.05em; }
-
-        html.is-zh .lead-card p {
-            font-family: var(--font-sans);
-            font-size: 1.04rem;
-            line-height: 1.95;
-            text-align: justify;
-        }
-
-        .lead-card strong { color: var(--ink); font-weight: 600; }
-
-        .statement-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 16px;
-            margin-top: 16px;
-        }
-
-        .s-card {
-            position: relative;
-            padding: 26px 28px 28px;
-            border-radius: var(--radius);
-            background: var(--bg-elev);
-            border: 1px solid var(--line);
-            box-shadow: var(--shadow-sm);
-            transition: transform .3s var(--ease), box-shadow .3s ease, border-color .3s ease;
-        }
-
-        .s-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: var(--line-2); }
-
-        .s-card-top {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            margin-bottom: 14px;
-        }
-
-        .s-card .label { margin: 4px 0 0; }
-
-        .s-num {
-            font-family: var(--font-serif);
-            font-style: italic;
-            font-size: 2.4rem;
-            line-height: 1;
-            color: var(--line-2);
-            transition: color .3s ease;
-        }
-
-        .s-card:hover .s-num { color: var(--accent-ring); }
-
-        .s-card h4 {
-            font-size: 1.28rem;
-            font-weight: 600;
-            margin-bottom: 10px;
-            letter-spacing: -0.01em;
-        }
-
-        html.is-zh .s-card h4 { font-family: 'Noto Serif SC', serif; font-size: 1.12rem; }
-
-        .s-card p {
-            margin: 0;
-            font-size: 0.93rem;
-            line-height: 1.8;
-            color: var(--ink-2);
-            hyphens: auto;
-        }
-
-        html.is-zh .s-card p { text-align: justify; }
-
-        /* ================= Tags ================= */
-        .tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin-top: 28px;
-        }
-
-        .tag {
-            font-family: var(--font-mono);
-            font-size: 0.78rem;
-            padding: 5px 12px;
-            border-radius: 999px;
-            border: 1px solid var(--line);
-            background: var(--bg-sunk);
-            color: var(--ink-2);
-            transition: all .2s ease;
-        }
-
-        .tag::before { content: "#"; color: var(--accent); margin-right: 2px; opacity: .8; }
-        .tag:hover { border-color: var(--accent-ring); color: var(--accent); background: var(--accent-soft); }
-
-        /* ================= Sections ================= */
-        .section { margin-top: 112px; }
-
-        .section-head {
-            display: flex;
-            align-items: center;
-            gap: 18px;
-            margin-bottom: 12px;
-        }
-
-        .sec-no {
-            font-family: var(--font-mono);
-            font-size: 0.78rem;
-            color: var(--accent);
-            padding: 3px 9px;
-            border-radius: 6px;
-            background: var(--accent-soft);
-        }
-
-        .section-head h2 {
-            font-size: clamp(1.6rem, 3vw, 2rem);
-            letter-spacing: -0.02em;
-            white-space: nowrap;
-        }
-
-        html.is-zh .section-head h2 { font-family: 'Noto Serif SC', serif; font-weight: 600; letter-spacing: 0.02em; }
-
-        .sec-rule { flex: 1; height: 1px; background: linear-gradient(to right, var(--line-2), transparent); }
-
-        .section-sub {
-            margin: 0 0 32px;
-            color: var(--ink-3);
-            font-size: 0.95rem;
-        }
-
-        .section-head + .entries,
-        .section-head + .course-grid { margin-top: 32px; }
-
-        /* ================= Projects ================= */
-        .entries { display: flex; flex-direction: column; gap: 18px; }
-
-        .project {
-            display: grid;
-            grid-template-columns: 64px 1fr;
-            gap: 8px;
-            padding: 30px 32px 30px 24px;
-            border-radius: var(--radius);
-            background: var(--bg-elev);
-            border: 1px solid var(--line);
-            box-shadow: var(--shadow-sm);
-            transition: transform .3s var(--ease), box-shadow .3s ease, border-color .3s ease;
-        }
-
-        .project:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: var(--line-2); }
-
-        .p-index {
-            font-family: var(--font-serif);
-            font-style: italic;
-            font-size: 1.9rem;
-            line-height: 1.1;
-            color: var(--line-2);
+        footer {
+            padding: 16px 24px 28px;
             text-align: center;
-            transition: color .3s ease;
-        }
-
-        .project:hover .p-index { color: var(--accent); }
-
-        .p-top {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            gap: 16px;
-            margin-bottom: 8px;
-        }
-
-        .p-title {
-            font-family: var(--font-serif);
-            font-size: 1.32rem;
-            font-weight: 600;
-            line-height: 1.32;
-            letter-spacing: -0.01em;
-        }
-
-        html.is-zh .p-title { font-family: 'Noto Serif SC', serif; font-size: 1.14rem; line-height: 1.55; }
-
-        .badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 7px;
-            flex-shrink: 0;
-            font-family: var(--font-mono);
-            font-size: 0.7rem;
-            font-weight: 500;
-            letter-spacing: 0.02em;
-            padding: 4px 10px;
-            border-radius: 999px;
-            border: 1px solid var(--line-2);
-            color: var(--ink-2);
-            background: var(--bg-sunk);
-            white-space: nowrap;
-            margin-top: 4px;
-        }
-
-        .badge.wip {
-            color: var(--warm);
-            border-color: color-mix(in srgb, var(--warm) 35%, transparent);
-            background: color-mix(in srgb, var(--warm) 8%, transparent);
-        }
-
-        .badge .pulse { width: 6px; height: 6px; }
-
-        .p-meta {
-            font-size: 0.84rem;
-            color: var(--ink-3);
-            margin-bottom: 12px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .p-meta i { font-size: 0.75rem; color: var(--accent); opacity: .8; }
-
-        .p-desc {
-            color: var(--ink-2);
-            font-size: 0.95rem;
-            line-height: 1.8;
-            margin-bottom: 18px;
-        }
-
-        html.is-zh .p-desc { text-align: justify; }
-
-        .links { display: flex; flex-wrap: wrap; gap: 8px; }
-
-        .links a {
-            display: inline-flex;
-            align-items: center;
-            gap: 7px;
-            font-family: var(--font-mono);
-            font-size: 0.75rem;
-            font-weight: 500;
-            text-decoration: none;
-            color: var(--ink-2);
-            padding: 5px 12px;
-            border-radius: 999px;
-            border: 1px solid var(--line-2);
-            transition: all .2s var(--ease);
-        }
-
-        .links a i { font-size: 0.65rem; transition: transform .2s var(--ease); }
-
-        .links a:hover { color: var(--accent); border-color: var(--accent-ring); background: var(--accent-soft); }
-        .links a:hover i { transform: translate(2px, -2px); }
-
-        /* ================= Notes ================= */
-        .note-list {
-            border-radius: var(--radius);
-            background: var(--bg-elev);
-            border: 1px solid var(--line);
-            box-shadow: var(--shadow-sm);
-            overflow: hidden;
-        }
-
-        .note {
-            display: grid;
-            grid-template-columns: 110px 1fr;
-            gap: 24px;
-            padding: 28px 32px;
-            transition: background-color .25s ease;
-        }
-
-        .note + .note { border-top: 1px solid var(--line); }
-        .note:hover { background: var(--accent-soft); }
-
-        .note-date {
-            font-family: var(--font-mono);
             font-size: 0.78rem;
             color: var(--ink-3);
-            padding-top: 6px;
-            letter-spacing: 0.02em;
         }
 
-        .note-date span {
-            display: block;
-            font-family: var(--font-serif);
-            font-size: 1.6rem;
-            line-height: 1.1;
-            color: var(--ink);
-            letter-spacing: -0.01em;
-        }
-
-        /* ================= Coursework ================= */
-        .course-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 14px;
-        }
-
-        .course {
-            position: relative;
-            padding: 20px 22px 22px;
-            border-radius: 14px;
-            background: var(--bg-elev);
-            border: 1px solid var(--line);
-            box-shadow: var(--shadow-sm);
-            overflow: hidden;
-            transition: transform .3s var(--ease), box-shadow .3s ease, border-color .3s ease;
-        }
-
-        .course::after {
-            content: "";
-            position: absolute;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            height: 2px;
-            background: linear-gradient(to right, var(--accent), var(--accent-2));
-            transform: scaleX(0);
-            transform-origin: left;
-            transition: transform .4s var(--ease);
-        }
-
-        .course:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: var(--line-2); }
-        .course:hover::after { transform: scaleX(1); }
-
-        .course-code {
-            display: block;
-            font-family: var(--font-mono);
-            font-size: 0.72rem;
-            font-weight: 500;
-            letter-spacing: 0.04em;
-            color: var(--accent);
-            margin-bottom: 8px;
-        }
-
-        .course-name {
-            font-family: var(--font-serif);
-            font-size: 1.1rem;
-            font-weight: 500;
-            line-height: 1.35;
-            color: var(--ink);
-        }
-
-        html.is-zh .course-name.zh { font-family: var(--font-sans); font-size: 0.98rem; font-weight: 500; }
-
-        /* ================= Footer ================= */
-        .site-footer {
-            margin-top: 128px;
-            padding: 32px 0 48px;
-            border-top: 1px solid var(--line);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 14px;
-            color: var(--ink-3);
-            font-size: 0.85rem;
-        }
-
-        .footer-motto { font-family: var(--font-serif); font-style: italic; font-size: 0.98rem; }
-        html.is-zh .footer-motto { font-family: 'Noto Serif SC', serif; font-style: normal; letter-spacing: 0.12em; }
-
-        .footer-links { display: flex; gap: 16px; }
-        .footer-links a { color: var(--ink-3); transition: color .2s ease; font-size: 1rem; }
-        .footer-links a:hover { color: var(--accent); }
-
-        /* ================= Reveal animation ================= */
-        .js .reveal {
-            opacity: 0;
-            transform: translateY(18px);
-            transition: opacity .8s var(--ease), transform .8s var(--ease);
-        }
-
-        .js .reveal.in { opacity: 1; transform: none; }
-
-        @media (prefers-reduced-motion: reduce) {
-            html { scroll-behavior: auto; }
-            .js .reveal { opacity: 1; transform: none; transition: none; }
-            .pulse::after { animation: none; }
-        }
-
-        /* ================= Responsive ================= */
-        @media (max-width: 820px) {
-            .main-nav { display: none; }
-            .course-grid { grid-template-columns: 1fr 1fr; }
-        }
-
-        @media (max-width: 640px) {
-            .container { padding: 0 20px; }
-            .header-inner { height: 60px; }
-            .vision-link { display: none; }
-            .hero { padding-top: 56px; }
-            .statement-grid, .course-grid { grid-template-columns: 1fr; }
-            .lead-card { padding: 26px 24px; }
-            .lead-card p { font-size: 1.08rem; }
-            .project { grid-template-columns: 1fr; padding: 24px 22px; }
-            .p-index { text-align: left; font-size: 1.4rem; }
-            .p-top { flex-direction: column; gap: 10px; }
-            .note { grid-template-columns: 1fr; gap: 8px; padding: 24px 22px; }
-            .note-date span { display: inline; font-size: 1.2rem; margin-right: 6px; }
-            .section { margin-top: 88px; }
-            .section-head h2 { white-space: normal; }
-            .site-footer { flex-direction: column; text-align: center; }
+        @media (max-width: 520px) {
+            .top-controls { padding: 16px 18px 0; }
+            .card { padding: 36px 24px 32px; }
         }
     </style>
 </head>
 
 <body>
+    <div class="top-controls">
+        <button class="icon-btn" onclick="toggleLanguage()" aria-label="Switch Language">
+            <span class="en">中文</span><span class="zh">EN</span>
+        </button>
+        <button class="icon-btn theme-btn" onclick="toggleTheme()" aria-label="Toggle dark mode">
+            <i class="fa-regular fa-moon"></i><i class="fa-regular fa-sun"></i>
+        </button>
+    </div>
 
-    <!-- ============ 顶部导航 ============ -->
-    <header class="site-header" id="siteHeader">
-        <div class="container header-inner">
-            <a href="index.html" class="logo">
-                <span class="avatar" aria-hidden="true">孔<img src="avatar.jpg" alt="" onerror="this.remove()"></span>
-                <span class="en">Kong Weihao</span>
-                <span class="zh">孔维豪</span>
-            </a>
+    <main>
+        <section class="card" aria-label="Identity">
+            <div class="avatar" aria-hidden="true">孔<img src="avatar.jpg" alt="" onerror="this.remove()"></div>
 
-            <div class="header-right">
-                <nav class="main-nav" aria-label="Primary">
-                    <a href="#about"><span class="en">About</span><span class="zh">关于</span></a>
-                    <a href="#projects"><span class="en">Projects</span><span class="zh">项目</span></a>
-                    <a href="#notes"><span class="en">Notes</span><span class="zh">笔记</span></a>
-                    <a href="#knowledge"><span class="en">Coursework</span><span class="zh">课程储备</span></a>
-                </nav>
-
-                <button class="icon-btn" onclick="toggleLanguage()" aria-label="Switch Language">
-                    <span class="en">中文</span><span class="zh">EN</span>
-                </button>
-                <button class="icon-btn theme-btn" onclick="toggleTheme()" aria-label="Toggle dark mode">
-                    <i class="fa-regular fa-moon"></i><i class="fa-regular fa-sun"></i>
-                </button>
-                <!-- 暂隐个人志趣入口，重新上线时取消注释即可
-                <a class="vision-link" href="simple.html" title="A contemplative essay on my research philosophy">
-                    <span class="en">Personal Vision</span><span class="zh">个人志趣</span>
-                    <i class="fa-solid fa-arrow-right"></i>
-                </a>
-                -->
-            </div>
-        </div>
-    </header>
-
-    <main class="container">
-
-        <!-- ============ Hero ============ -->
-        <section id="about" class="hero">
-            <div class="eyebrow reveal">
-                <span class="pulse"></span>
-                <span class="en">Undergraduate Researcher · XAUAT</span>
-                <span class="zh">本科生 · 西安建筑科技大学</span>
+            <div class="status">
+                <span class="dot"></span>
+                <span class="zh">主页整理中</span>
+                <span class="en">Under Revision</span>
             </div>
 
-            <h1 class="en reveal">Exploring the <em>Cognitive Architecture</em> of Embodied Agents.</h1>
-            <h1 class="zh reveal">探索具身智能体的<em>认知架构</em></h1>
+            <h1 class="zh">孔维豪</h1>
+            <h1 class="en">Kong Weihao</h1>
 
-            <p class="subtitle en reveal">
-                Undergraduate @ Xi'an University of Architecture and Technology (XAUAT).
-                Interested in general embodied intelligence and full-size humanoids for open natural environments, currently focusing on deep reinforcement learning, large-to-small model capability transfer, and agent self-improvement.
-            </p>
-            <p class="subtitle zh reveal">
-                本科生 @ 西安建筑科技大学 (XAUAT)。关注面向自然开放场景的通用具身智能与全尺寸人形机器人，当前研究聚焦于深度强化学习、大模型向小模型的能力迁移与智能体自我改进。
-            </p>
+            <div class="aliases zh">Kong Weihao · Weihao Kong · Elexs126</div>
+            <div class="aliases en">孔维豪 · Weihao Kong · Elexs126</div>
 
-            <div class="hero-actions reveal">
+            <p class="affiliation zh">西安建筑科技大学（西建大 · XAUAT）</p>
+            <p class="affiliation en">Xi'an University of Architecture and Technology (XAUAT)</p>
+
+            <div class="divider"></div>
+
+            <p class="notice zh">个人档案与随笔正在整理更新中，完整内容将于近期恢复开放。</p>
+            <p class="notice en">Personal profile and notes are currently being revised and will return soon.</p>
+
+            <div class="actions">
                 <a class="btn btn-primary" href="mailto:elexs126@gmail.com">
                     <i class="fa-regular fa-envelope"></i> Email
                 </a>
-                <a class="btn" href="https://github.com/elexs126" target="_blank" rel="noopener">
+                <a class="btn" href="https://github.com/elexs126" target="_blank" rel="me noopener">
                     <i class="fa-brands fa-github"></i> GitHub
                 </a>
-                <!-- 暂隐个人志趣入口，重新上线时取消注释即可
-                <a class="btn" href="simple.html">
-                    <i class="fa-regular fa-compass"></i>
-                    <span class="en">Personal Vision</span><span class="zh">个人志趣</span>
-                </a>
-                -->
-            </div>
-
-            <!-- 研究陈述（中文） -->
-            <div class="statement zh">
-                <div class="lead-card reveal">
-                    <span class="label">研究陈述</span>
-                    <p>我希望构建的是真正能进入人类日常世界的<strong>通用智能生命</strong>。在具体形态上，我重点关注与人同尺度的<strong>全尺寸人形机器人</strong>，同时对其他一切形态保持开放；在场景上，我着眼于未经专门改造的自然开放环境，希望智能体走出封闭的工业边界，在真实世界里与人自然交互。</p>
-                    <p>围绕这一目标，相较于面向单一任务或特定硬件的定制化调优，我更关注不绑定特定本体与传感器形态的<strong>通用算法</strong>，着力探索自然场景下的<strong>底层迁移与跨任务泛化</strong>——寻找能够从根本上整体抬升通用能力基线的方法。目前，我的研究主要围绕<strong>深度强化学习</strong>、<strong>大模型向小模型的能力迁移</strong>，以及智能体的<strong>持续自我改进（Self-Improvement）</strong>展开。</p>
-                </div>
-                <div class="statement-grid">
-                    <div class="s-card reveal">
-                        <div class="s-card-top">
-                            <span class="label">研究取向 · 底层机制</span>
-                            <span class="s-num">01</span>
-                        </div>
-                        <h4>第一性原理与统一框架</h4>
-                        <p>致力于穿透表层现象，寻找能够统一解释系统行为的底层规律，而非依赖特定场景下的启发式技巧（Heuristics）或局部修补。在构建智能系统时，重点关注如何剥离冗余的人工规则、厘清决定系统能力上限的核心结构，使方法具备跨任务泛化与长程演进的潜力。</p>
-                    </div>
-                    <div class="s-card reveal">
-                        <div class="s-card-top">
-                            <span class="label">研究方法 · 实证路径</span>
-                            <span class="s-num">02</span>
-                        </div>
-                        <h4>可控仿真与系统推演</h4>
-                        <p>现实世界中的复杂系统研究，往往受制于高昂的试错成本与不可控的耦合变量。为此，我依托高保真物理仿真构建可复现、变量严格可控的实验底座；通过算法设计与对照实验检验核心假设的成立边界，在严密的系统推演中沉淀可泛化的智能体能力。</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Research statement (EN) -->
-            <div class="statement en">
-                <div class="lead-card reveal">
-                    <span class="label">Research Statement</span>
-                    <p>I aspire to build <strong>general intelligent beings</strong> capable of truly entering everyday human life. In terms of embodiment, I focus primarily on human-scale <strong>full-size humanoid robots</strong>, while remaining open to all other forms; in terms of environment, I look beyond enclosed industrial settings toward unmodified, open natural worlds where agents can interact naturally with people.</p>
-                    <p>Guided by this goal, rather than tailoring specialized solutions to isolated tasks or fixed hardware, I focus on <strong>general-purpose algorithms</strong> decoupled from specific embodiments or sensor suites. My emphasis lies on <strong>foundational transfer and cross-task generalization</strong> in natural settings—seeking methods that fundamentally raise the overall capability baseline across tasks. Currently, my research centers on <strong>deep reinforcement learning</strong>, <strong>transferring capabilities from large models to compact models</strong>, and <strong>continual self-improvement</strong> in autonomous agents.</p>
-                </div>
-                <div class="statement-grid">
-                    <div class="s-card reveal">
-                        <div class="s-card-top">
-                            <span class="label">Perspective · Mechanisms</span>
-                            <span class="s-num">01</span>
-                        </div>
-                        <h4>First Principles &amp; Unified Frameworks</h4>
-                        <p>I aim to look past surface phenomena to uncover underlying principles that uniformly explain system behavior, rather than relying on scenario-specific heuristics or local patches. When building intelligent systems, I focus on stripping away redundant hand-crafted rules and clarifying the core structures that govern capability ceilings, enabling cross-task generalization and long-term evolution.</p>
-                    </div>
-                    <div class="s-card reveal">
-                        <div class="s-card-top">
-                            <span class="label">Methodology · Empirical Path</span>
-                            <span class="s-num">02</span>
-                        </div>
-                        <h4>Controlled Simulation &amp; Systematic Deduction</h4>
-                        <p>Studying complex systems in the real world is often constrained by prohibitive trial-and-error costs and uncontrollable coupled variables. To address this, I build reproducible experimental foundations with strictly controlled variables in high-fidelity physics simulations—testing the validity boundaries of core hypotheses through algorithm design and controlled experiments to distill generalizable agent capabilities.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="tags reveal">
-                <span class="tag"><span class="en">Embodied_AI</span><span class="zh">具身智能</span></span>
-                <span class="tag"><span class="en">Cognitive_Modeling</span><span class="zh">认知模型</span></span>
-                <span class="tag"><span class="en">RSI</span><span class="zh">递归自我改进</span></span>
-                <span class="tag"><span class="en">Causal_Inference</span><span class="zh">因果推断</span></span>
             </div>
         </section>
-
-        <!-- ============ Projects ============ -->
-        <section id="projects" class="section">
-            <div class="section-head reveal">
-                <span class="sec-no">01</span>
-                <h2 class="en">Selected Projects &amp; Implementations</h2>
-                <h2 class="zh">精选项目与算法复现</h2>
-                <span class="sec-rule"></span>
-            </div>
-
-            <div class="entries">
-                <article class="project reveal">
-                    <div class="p-index">i.</div>
-                    <div>
-                        <div class="p-top">
-                            <h3 class="p-title en">Unified Whole-Body Control and World Model Planning for Dynamic Locomotion</h3>
-                            <h3 class="p-title zh">面向动态行走的统一全身控制与世界模型规划架构</h3>
-                            <span class="badge wip"><span class="pulse warm"></span>Work in Progress</span>
-                        </div>
-                        <div class="p-meta">
-                            <i class="fa-solid fa-flask"></i>
-                            <span class="en">Independent Research &amp; Prototyping</span>
-                            <span class="zh">独立研究与原型验证</span>
-                        </div>
-                        <div class="p-desc en">Proposed a hierarchical framework where a Transformer-based world model generates latent state trajectories, which are subsequently tracked by a convex MPC controller. Currently building the simulation pipeline to enable the humanoid agent to evaluate physical consequences prior to execution.</div>
-                        <div class="p-desc zh">提出一种分层控制框架：利用基于 Transformer 的世界模型生成潜在状态轨迹，并通过凸优化 MPC 控制器精确跟踪，使人形机器人能够在迈步前推演物理交互后果。目前正在搭建仿真验证管线。</div>
-                        <div class="links">
-                            <a href="https://github.com/elexs126" target="_blank" rel="noopener">Architecture Draft <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                            <a href="https://github.com/elexs126" target="_blank" rel="noopener">Simulation Pipeline <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="project reveal">
-                    <div class="p-index">ii.</div>
-                    <div>
-                        <div class="p-top">
-                            <h3 class="p-title en">Reproducing 'Learning to Walk' via Deep Reinforcement Learning</h3>
-                            <h3 class="p-title zh">基于深度强化学习的“Learning to Walk”算法复现与理论分析</h3>
-                            <span class="badge">Technical Report</span>
-                        </div>
-                        <div class="p-meta">
-                            <i class="fa-solid fa-graduation-cap"></i>
-                            <span class="en">Advanced Course Project · PyTorch &amp; MuJoCo</span>
-                            <span class="zh">高阶课程设计 · PyTorch &amp; MuJoCo</span>
-                        </div>
-                        <div class="p-desc en">Implemented the PPO algorithm from scratch in PyTorch to train a humanoid agent in MuJoCo. Deliberately stripped away ad-hoc engineering tricks to isolate and analyze the theoretical impact of reward structure on gait symmetry and energetic efficiency.</div>
-                        <div class="p-desc zh">使用 PyTorch 从零实现 PPO 算法，并在 MuJoCo 环境中训练人形智能体。刻意剥离繁杂的工程化 Trick，纯粹从机制层面分析奖励函数结构对步态对称性与能量效率的理论影响。</div>
-                        <div class="links">
-                            <a href="https://github.com/elexs126" target="_blank" rel="noopener">PDF Report <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                            <a href="https://github.com/elexs126" target="_blank" rel="noopener">GitHub Code <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="project reveal">
-                    <div class="p-index">iii.</div>
-                    <div>
-                        <div class="p-top">
-                            <h3 class="p-title en">Attention-Based Policy Generalization in Continuous Control</h3>
-                            <h3 class="p-title zh">稀疏奖励环境下的注意力机制策略泛化探索</h3>
-                            <span class="badge">Code Repository</span>
-                        </div>
-                        <div class="p-meta">
-                            <i class="fa-solid fa-code"></i>
-                            <span class="en">Independent Implementation</span>
-                            <span class="zh">独立实验性项目</span>
-                        </div>
-                        <div class="p-desc en">Probed how Transformer-style cross-sequence attention can be integrated into on-policy RL paradigms, evaluating zero-shot policy generalization across unseen physical dynamics.</div>
-                        <div class="p-desc zh">探索如何将类 Transformer 的跨序列注意力机制引入传统在线强化学习范式，重点考察策略模型在未见物理动力学环境下的零样本泛化行为。</div>
-                        <div class="links">
-                            <a href="https://github.com/elexs126" target="_blank" rel="noopener">GitHub Code <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                            <a href="https://github.com/elexs126" target="_blank" rel="noopener">Tech Notes <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                        </div>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <!-- ============ Notes ============ -->
-        <section id="notes" class="section">
-            <div class="section-head reveal">
-                <span class="sec-no">02</span>
-                <h2 class="en">Technical Notes &amp; Seminar Talks</h2>
-                <h2 class="zh">理论笔记与学术分享</h2>
-                <span class="sec-rule"></span>
-            </div>
-            <p class="section-sub en reveal">Documenting mathematical derivations, theoretical proofs, and literature critiques.</p>
-            <p class="section-sub zh reveal">记录数学推导、理论证明过程与核心文献评述。</p>
-
-            <div class="note-list reveal">
-                <article class="note">
-                    <div class="note-date"><span>Oct</span>2024</div>
-                    <div>
-                        <h3 class="p-title en">The Geometry of Control: Lie Algebra in Robotics</h3>
-                        <h3 class="p-title zh">控制的几何学：机器人学中的李群与李代数</h3>
-                        <div class="p-meta" style="margin-top:6px;">
-                            <i class="fa-solid fa-person-chalkboard"></i>
-                            <span class="en">Seminar Talk @ Robotics Group</span>
-                            <span class="zh">机器人课题组研讨会报告</span>
-                        </div>
-                        <div class="p-desc en">Systematic exposition of SO(3) and SE(3) manifolds, tangent spaces, and their direct applications in rigid-body dynamics and whole-body kinematics.</div>
-                        <div class="p-desc zh">系统梳理 SO(3) 与 SE(3) 流形、切空间映射及其在刚体动力学与全身运动学建模中的直接应用。</div>
-                        <div class="links">
-                            <a href="https://github.com/elexs126" target="_blank" rel="noopener">Slides <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                            <a href="https://github.com/elexs126" target="_blank" rel="noopener">Derivation Notes <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="note">
-                    <div class="note-date"><span>Dec</span>2024</div>
-                    <div>
-                        <h3 class="p-title en">Derivations on Policy Gradient and Trust Region Methods</h3>
-                        <h3 class="p-title zh">策略梯度与置信域方法的完整数学推导</h3>
-                        <div class="p-meta" style="margin-top:6px;">
-                            <i class="fa-solid fa-book-open"></i>
-                            <span class="en">Self-Study Monograph · Advanced RL</span>
-                            <span class="zh">高阶强化学习理论手稿</span>
-                        </div>
-                        <div class="p-desc en">Step-by-step mathematical proofs from vanilla REINFORCE and Natural Policy Gradient to monotonic improvement guarantees in TRPO and PPO.</div>
-                        <div class="p-desc zh">从基础 REINFORCE、自然策略梯度到 TRPO 单调改进保证与 PPO 裁剪目标的完整数学证明推导，附带注释的 PyTorch 实现对照。</div>
-                        <div class="links">
-                            <a href="https://github.com/elexs126" target="_blank" rel="noopener">Math Notes (PDF) <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                        </div>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <!-- ============ Coursework ============ -->
-        <section id="knowledge" class="section">
-            <div class="section-head reveal">
-                <span class="sec-no">03</span>
-                <h2 class="en">Foundations &amp; Advanced Coursework</h2>
-                <h2 class="zh">理论基础与核心课程储备</h2>
-                <span class="sec-rule"></span>
-            </div>
-
-            <div class="course-grid">
-                <div class="course reveal">
-                    <span class="course-code">MIT 6.8210</span>
-                    <div class="course-name">Underactuated Robotics</div>
-                </div>
-                <div class="course reveal">
-                    <span class="course-code">UCB CS285</span>
-                    <div class="course-name">Deep Reinforcement Learning</div>
-                </div>
-                <div class="course reveal">
-                    <span class="course-code">CMU 16-831</span>
-                    <div class="course-name">Introduction to Robot Learning</div>
-                </div>
-                <div class="course reveal">
-                    <span class="course-code">Stanford EE364a</span>
-                    <div class="course-name en">Convex Optimization</div>
-                    <div class="course-name zh">凸优化 (Convex Optimization)</div>
-                </div>
-                <div class="course reveal">
-                    <span class="course-code">Theory &amp; Flow</span>
-                    <div class="course-name en">Deep Learning &amp; Generative Models</div>
-                    <div class="course-name zh">深度学习与生成式模型</div>
-                </div>
-                <div class="course reveal">
-                    <span class="course-code">Foundations</span>
-                    <div class="course-name en">Linear Algebra &amp; Manifold Calculus</div>
-                    <div class="course-name zh">高等代数学与流形微积分</div>
-                </div>
-            </div>
-        </section>
-
-        <footer class="site-footer">
-            <div>&copy; 2026 孔维豪 (Kong Weihao)</div>
-            <div class="footer-motto">
-                <span class="en">Designed for formal clarity and structural rigor.</span>
-                <span class="zh">行而不辍，履践致远</span>
-            </div>
-            <div class="footer-links">
-                <a href="mailto:elexs126@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
-                <a href="https://github.com/elexs126" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-            </div>
-        </footer>
     </main>
+
+    <footer>&copy; 2026 孔维豪 (Kong Weihao)</footer>
 
     <script>
         function toggleLanguage() {
@@ -1196,44 +398,7 @@
             d.setAttribute('data-theme', t);
             localStorage.setItem('cv-theme', t);
         }
-
-        (function () {
-            // 滚动时为导航栏添加分隔线
-            var header = document.getElementById('siteHeader');
-            var onScroll = function () { header.classList.toggle('scrolled', window.scrollY > 8); };
-            window.addEventListener('scroll', onScroll, { passive: true });
-            onScroll();
-
-            if (!('IntersectionObserver' in window)) {
-                document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
-                return;
-            }
-
-            // 进入视口渐显
-            var io = new IntersectionObserver(function (entries) {
-                entries.forEach(function (e) {
-                    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-                });
-            }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-            document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
-
-            // 导航高亮当前章节
-            var links = {};
-            document.querySelectorAll('.main-nav a').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
-            var spy = new IntersectionObserver(function (entries) {
-                entries.forEach(function (e) {
-                    if (e.isIntersecting) {
-                        Object.keys(links).forEach(function (k) { links[k].classList.toggle('active', k === e.target.id); });
-                    }
-                });
-            }, { rootMargin: '-45% 0px -50% 0px' });
-            Object.keys(links).forEach(function (id) {
-                var s = document.getElementById(id);
-                if (s) spy.observe(s);
-            });
-        })();
     </script>
-
 </body>
 
 </html>
