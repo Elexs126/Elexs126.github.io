@@ -359,10 +359,12 @@
             list-style: none;
             margin: 0;
             padding: 0;
+            counter-reset: q;
             border-top: 1px solid var(--line);
         }
 
         .question-item {
+            counter-increment: q;
             display: grid;
             grid-template-columns: 56px 1fr;
             gap: 10px;
@@ -381,6 +383,9 @@
             transition: opacity .25s ease;
         }
 
+        /* 序号自动生成：增删或调换问题时无需手动改 I./II./III. */
+        .q-index::before { content: counter(q, upper-roman) "."; }
+
         .question-item:hover .q-index { opacity: 1; }
 
         .q-tag {
@@ -393,6 +398,9 @@
             color: var(--accent);
             margin-bottom: 8px;
         }
+
+        /* 中文标签：等宽字体无中文字形，0.7rem 下偏小，改用无衬线并略放大 */
+        html.is-zh .q-tag { font-family: var(--font-sans); font-size: 0.76rem; letter-spacing: 0.06em; }
 
         .q-title {
             margin: 0 0 10px;
@@ -609,7 +617,7 @@
 
             <ol class="question-list zh">
                 <li class="question-item reveal">
-                    <span class="q-index">I.</span>
+                    <span class="q-index" aria-hidden="true"></span>
                     <div>
                         <span class="q-tag">最小先验与涌现</span>
                         <h3 class="q-title">剥离人为奖励塑形之后，多简化的目标结构就足以让高自由度智能体自发涌现稳定、节能的运动能力？</h3>
@@ -617,7 +625,7 @@
                     </div>
                 </li>
                 <li class="question-item reveal">
-                    <span class="q-index">II.</span>
+                    <span class="q-index" aria-hidden="true"></span>
                     <div>
                         <span class="q-tag">世界模型的因果边界</span>
                         <h3 class="q-title">世界模型如何区分训练分布内的统计相关与真实物理因果，在未见环境或动力学突变下避免“物理幻觉”？</h3>
@@ -625,7 +633,7 @@
                     </div>
                 </li>
                 <li class="question-item reveal">
-                    <span class="q-index">III.</span>
+                    <span class="q-index" aria-hidden="true"></span>
                     <div>
                         <span class="q-tag">持续交互与自我迭代 · RSI</span>
                         <h3 class="q-title">智能体如何在非平稳的长程交互中持续演化自身表征与策略，既不遗忘旧能力，也不陷入局部最优的自我锁定？</h3>
@@ -636,7 +644,7 @@
 
             <ol class="question-list en">
                 <li class="question-item reveal">
-                    <span class="q-index">I.</span>
+                    <span class="q-index" aria-hidden="true"></span>
                     <div>
                         <span class="q-tag">Minimal Priors &amp; Emergence</span>
                         <h3 class="q-title">Once ad-hoc reward shaping is stripped away, how minimal an objective structure suffices for stable, energy-efficient locomotion to emerge?</h3>
@@ -644,7 +652,7 @@
                     </div>
                 </li>
                 <li class="question-item reveal">
-                    <span class="q-index">II.</span>
+                    <span class="q-index" aria-hidden="true"></span>
                     <div>
                         <span class="q-tag">Causal Boundaries of World Models</span>
                         <h3 class="q-title">How can a world model distinguish in-distribution statistical correlation from physical causality, avoiding hallucinations under unseen dynamics?</h3>
@@ -652,7 +660,7 @@
                     </div>
                 </li>
                 <li class="question-item reveal">
-                    <span class="q-index">III.</span>
+                    <span class="q-index" aria-hidden="true"></span>
                     <div>
                         <span class="q-tag">Continual Interaction &amp; RSI</span>
                         <h3 class="q-title">How can an agent continually evolve its representations and policies over long, non-stationary interactions without forgetting or collapsing into local optima?</h3>
