@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>个人志趣 | 孔维豪 (Kong Weihao)</title>
-    <meta name="description" content="孔维豪 (Kong Weihao) — Personal research vision on embodied intelligence and cognitive architectures.">
+    <meta name="description" content="孔维豪 (Kong Weihao) — Personal vision, open questions in embodied intelligence, and notes beyond research.">
     <meta name="author" content="孔维豪, Kong Weihao">
     <link rel="icon"
         href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2324456F'/%3E%3Ctext x='50%25' y='54%25' font-family='serif' font-size='36' font-weight='700' fill='%23fff' dominant-baseline='middle' text-anchor='middle'%3E孔%3C/text%3E%3C/svg%3E">
@@ -333,7 +333,7 @@
             font-size: 1.7rem;
             font-weight: 500;
             letter-spacing: -0.015em;
-            margin: 0 0 32px;
+            margin: 0 0 12px;
         }
 
         html.is-zh h2 { font-family: var(--font-serif-zh); font-weight: 600; font-size: 1.45rem; letter-spacing: 0.06em; }
@@ -346,147 +346,161 @@
             color: var(--accent);
         }
 
-        /* ===== 研究志趣列表 ===== */
-        .interest-list {
+        .section-lead {
+            margin: 0 0 32px;
+            font-family: var(--font-sans);
+            font-size: 0.92rem;
+            line-height: 1.75;
+            color: var(--ink-3);
+        }
+
+        /* ===== 核心追问列表 ===== */
+        .question-list {
             list-style: none;
             margin: 0;
             padding: 0;
-            counter-reset: item;
             border-top: 1px solid var(--line);
         }
 
-        .interest-list li {
-            counter-increment: item;
+        .question-item {
             display: grid;
-            grid-template-columns: 52px 1fr;
-            gap: 8px;
-            padding: 22px 0;
+            grid-template-columns: 56px 1fr;
+            gap: 10px;
+            padding: 28px 0;
             border-bottom: 1px solid var(--line);
-            color: var(--ink-2);
-            font-size: 0.98em;
-            line-height: 1.75;
         }
 
-        .interest-list li::before {
-            content: counter(item, upper-roman) ".";
+        .q-index {
             font-family: var(--font-serif);
             font-style: italic;
-            font-size: 1.25rem;
-            line-height: 1.4;
+            font-size: 1.45rem;
+            line-height: 1.3;
             color: var(--accent);
-            opacity: .75;
+            opacity: .72;
+            padding-top: 2px;
+            transition: opacity .25s ease;
         }
 
-        .interest-list strong {
-            display: block;
-            color: var(--ink);
-            font-weight: 600;
-            font-size: 1.08em;
-            margin-bottom: 2px;
-        }
+        .question-item:hover .q-index { opacity: 1; }
 
-        .interest-list .note { font-size: 0.95em; }
-
-        /* ===== 项目卡片 ===== */
-        .project-card {
-            padding: 30px 32px;
-            margin-bottom: 18px;
-            border-radius: 16px;
-            background: var(--bg-elev);
-            border: 1px solid var(--line);
-            box-shadow: var(--shadow-sm);
-            transition: transform .3s var(--ease), box-shadow .3s ease, border-color .3s ease;
-        }
-
-        .project-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: var(--line-2); }
-
-        .project-context {
+        .q-tag {
             display: inline-block;
             font-family: var(--font-mono);
             font-size: 0.7rem;
             font-weight: 500;
-            letter-spacing: 0.12em;
+            letter-spacing: 0.08em;
             text-transform: uppercase;
             color: var(--accent);
-            padding: 3px 10px;
-            border-radius: 999px;
-            background: var(--accent-soft);
-            margin-bottom: 14px;
+            margin-bottom: 8px;
         }
 
-        .project-title {
-            font-size: 1.32rem;
+        .q-title {
+            margin: 0 0 10px;
+            font-size: 1.24rem;
             font-weight: 600;
-            line-height: 1.38;
+            line-height: 1.45;
+            color: var(--ink);
             letter-spacing: -0.01em;
-            margin: 0 0 12px;
         }
 
-        html.is-zh .project-title { font-size: 1.12rem; line-height: 1.65; letter-spacing: 0.02em; }
+        html.is-zh .q-title {
+            font-family: var(--font-serif-zh);
+            font-size: 1.1rem;
+            line-height: 1.7;
+            letter-spacing: 0.02em;
+        }
 
-        .project-desc {
-            margin: 0 0 18px;
-            font-size: 0.95em;
+        .q-note {
+            margin: 0;
+            font-family: var(--font-sans);
+            font-size: 0.92rem;
+            line-height: 1.85;
             color: var(--ink-2);
         }
 
-        html.is-zh .project-desc { font-family: var(--font-sans); font-size: 0.94rem; line-height: 1.95; text-align: justify; }
-        html.is-en .project-desc { font-family: var(--font-sans); font-size: 0.93rem; line-height: 1.8; }
+        html.is-zh .q-note { text-align: justify; }
 
-        .project-link {
+        /* ===== 学术之外 ===== */
+        .beyond-list {
+            border-top: 1px solid var(--line);
+        }
+
+        .beyond-row {
+            display: grid;
+            grid-template-columns: 176px 1fr;
+            gap: 24px;
+            padding: 22px 0;
+            border-bottom: 1px solid var(--line);
+            align-items: baseline;
+        }
+
+        .beyond-label {
+            font-weight: 600;
+            font-size: 1.05rem;
+            line-height: 1.5;
+            color: var(--ink);
+        }
+
+        html.is-zh .beyond-label {
+            font-family: var(--font-serif-zh);
+            font-size: 1.02rem;
+            letter-spacing: 0.04em;
+        }
+
+        .beyond-text {
+            margin: 0;
+            font-family: var(--font-sans);
+            font-size: 0.92rem;
+            line-height: 1.85;
+            color: var(--ink-2);
+        }
+
+        html.is-zh .beyond-text { text-align: justify; }
+
+        /* ===== 过渡引导 ===== */
+        .bridge {
+            margin-top: 84px;
+            padding: 26px 30px;
+            border-radius: 16px;
+            background: var(--bg-sunk);
+            border: 1px solid var(--line);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+            font-family: var(--font-sans);
+        }
+
+        .bridge p {
+            margin: 0;
+            font-size: 0.9rem;
+            line-height: 1.75;
+            color: var(--ink-2);
+        }
+
+        .bridge-btn {
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            font-family: var(--font-sans);
+            flex-shrink: 0;
+            padding: 9px 18px;
+            border-radius: 999px;
+            background: var(--ink);
+            color: var(--bg);
+            text-decoration: none;
             font-size: 0.82rem;
             font-weight: 500;
-            color: var(--accent);
-            text-decoration: none;
+            white-space: nowrap;
+            transition: transform .2s var(--ease), box-shadow .2s ease;
         }
 
-        .project-link i { font-size: 0.7rem; transition: transform .2s var(--ease); }
-        .project-link:hover i { transform: translateX(4px); }
-
-        /* ===== 在研工作 ===== */
-        .wip-box {
-            position: relative;
-            padding: 28px 32px 28px 60px;
-            border-radius: 16px;
-            border: 1px dashed var(--line-2);
-            background: repeating-linear-gradient(-45deg, transparent 0 10px, var(--accent-soft) 10px 11px);
-            color: var(--ink-2);
-            font-family: var(--font-sans);
-            font-size: 0.94rem;
-            line-height: 1.95;
-        }
-
-        .wip-box .pulse {
-            position: absolute;
-            left: 30px;
-            top: 38px;
-            width: 9px;
-            height: 9px;
-            border-radius: 50%;
-            background: var(--warm);
-        }
-
-        .wip-box .pulse::after {
-            content: "";
-            position: absolute;
-            inset: 0;
-            border-radius: 50%;
-            background: inherit;
-            animation: pulse 2s ease-out infinite;
-        }
-
-        @keyframes pulse {
-            0% { transform: scale(1); opacity: .6; }
-            100% { transform: scale(3); opacity: 0; }
-        }
+        .bridge-btn i { font-size: 0.72rem; transition: transform .2s var(--ease); }
+        .bridge-btn:hover { transform: translateY(-1px); box-shadow: var(--shadow-md); }
+        .bridge-btn:hover i { transform: translateX(3px); }
 
         /* ===== 页脚 ===== */
         footer {
-            margin-top: 120px;
+            margin-top: 72px;
             padding: 32px 0 56px;
             border-top: 1px solid var(--line);
             display: flex;
@@ -509,7 +523,6 @@
         @media (prefers-reduced-motion: reduce) {
             html { scroll-behavior: auto; }
             .js .reveal { opacity: 1; transform: none; transition: none; }
-            .wip-box .pulse::after { animation: none; }
         }
 
         @media (max-width: 640px) {
@@ -518,10 +531,9 @@
             .container, .top-inner { padding: 0 20px; }
             .masthead { padding: 64px 0 44px; }
             .contact-inline { flex-wrap: wrap; justify-content: center; }
-            .project-card { padding: 24px 22px; }
-            .wip-box { padding: 24px 22px 24px 48px; }
-            .wip-box .pulse { left: 22px; top: 34px; }
-            .interest-list li { grid-template-columns: 40px 1fr; }
+            .question-item { grid-template-columns: 42px 1fr; padding: 24px 0; }
+            .beyond-row { grid-template-columns: 1fr; gap: 6px; padding: 20px 0; }
+            .bridge { flex-direction: column; align-items: flex-start; padding: 22px; }
             footer { flex-direction: column; text-align: center; }
         }
     </style>
@@ -589,67 +601,121 @@
             </div>
         </article>
 
-        <!-- 研究志趣 -->
-        <section>
-            <h2 class="reveal"><span class="num">01</span><span class="zh">研究志趣</span><span class="en">Research Interests</span></h2>
-            <ul class="interest-list zh">
-                <li class="reveal"><div><strong>具身智能与全身控制</strong><span class="note">面向人形载体的高保真仿真运动控制、世界模型规划与通用策略学习（Whole-Body Control &amp; World Models）</span></div></li>
-                <li class="reveal"><div><strong>递归自我改进系统</strong><span class="note">智能体在持续物理交互中的自主表征演化与策略迭代 (Recursive Self-Improvement / RSI)</span></div></li>
-                <li class="reveal"><div><strong>因果推断与物理表征学习</strong><span class="note">跨越仿真与真实物理环境边界的不变性结构提取 (Causal &amp; World Representation Learning)</span></div></li>
-            </ul>
-            <ul class="interest-list en">
-                <li class="reveal"><div><strong>Embodied AI &amp; Whole-Body Control</strong><span class="note">High-fidelity simulation locomotion control, world model planning, and general policy learning for humanoid platforms</span></div></li>
-                <li class="reveal"><div><strong>Recursive Self-Improvement (RSI)</strong><span class="note">Autonomous representation evolution and policy iteration through continuous interaction</span></div></li>
-                <li class="reveal"><div><strong>Causal &amp; World Representation Learning</strong><span class="note">Extracting invariant physical structures across simulation and real-world dynamics</span></div></li>
-            </ul>
+        <!-- 核心追问 -->
+        <section id="questions">
+            <h2 class="reveal"><span class="num">01</span><span class="zh">核心追问</span><span class="en">Open Questions</span></h2>
+            <p class="section-lead zh reveal">比起罗列研究领域，下面这几个尚未完全回答的问题更能说明我正在思考什么。</p>
+            <p class="section-lead en reveal">More than a list of research topics, these open questions capture what genuinely occupies my thinking.</p>
+
+            <ol class="question-list zh">
+                <li class="question-item reveal">
+                    <span class="q-index">I.</span>
+                    <div>
+                        <span class="q-tag">最小先验与涌现</span>
+                        <h3 class="q-title">剥离人为奖励塑形之后，多简化的目标结构就足以让高自由度智能体自发涌现稳定、节能的运动能力？</h3>
+                        <p class="q-note">精细的工程技巧往往能快速换来漂亮的演示效果，却也容易掩盖系统真正的瓶颈。只有把冗余的人工假设逐层剥离，才能看清学习机制本身的上限与边界。</p>
+                    </div>
+                </li>
+                <li class="question-item reveal">
+                    <span class="q-index">II.</span>
+                    <div>
+                        <span class="q-tag">世界模型的因果边界</span>
+                        <h3 class="q-title">世界模型如何区分训练分布内的统计相关与真实物理因果，在未见环境或动力学突变下避免“物理幻觉”？</h3>
+                        <p class="q-note">若预测模型仅仅记住了表层相关性，规划便很难走出训练集。让内部表征对齐跨环境不变的因果结构，是从封闭仿真迈向开放世界的关键。</p>
+                    </div>
+                </li>
+                <li class="question-item reveal">
+                    <span class="q-index">III.</span>
+                    <div>
+                        <span class="q-tag">持续交互与自我迭代 · RSI</span>
+                        <h3 class="q-title">智能体如何在非平稳的长程交互中持续演化自身表征与策略，既不遗忘旧能力，也不陷入局部最优的自我锁定？</h3>
+                        <p class="q-note">静态离线训练终究受限于人类预设的数据边界。真正趋近通用的自主智能，需要在与环境的闭环交互中具备稳定且可扩展的自我改进机制。</p>
+                    </div>
+                </li>
+            </ol>
+
+            <ol class="question-list en">
+                <li class="question-item reveal">
+                    <span class="q-index">I.</span>
+                    <div>
+                        <span class="q-tag">Minimal Priors &amp; Emergence</span>
+                        <h3 class="q-title">Once ad-hoc reward shaping is stripped away, how minimal an objective structure suffices for stable, energy-efficient locomotion to emerge?</h3>
+                        <p class="q-note">Carefully tuned engineering heuristics often produce impressive demos while obscuring real bottlenecks. Removing redundant human priors is the only way to see where the learning mechanism itself reaches its limit.</p>
+                    </div>
+                </li>
+                <li class="question-item reveal">
+                    <span class="q-index">II.</span>
+                    <div>
+                        <span class="q-tag">Causal Boundaries of World Models</span>
+                        <h3 class="q-title">How can a world model distinguish in-distribution statistical correlation from physical causality, avoiding hallucinations under unseen dynamics?</h3>
+                        <p class="q-note">If a predictive model merely memorizes surface regularities, planning cannot generalize beyond its training regime. Aligning latent representations with invariant causal structure is essential for moving from closed simulation to open worlds.</p>
+                    </div>
+                </li>
+                <li class="question-item reveal">
+                    <span class="q-index">III.</span>
+                    <div>
+                        <span class="q-tag">Continual Interaction &amp; RSI</span>
+                        <h3 class="q-title">How can an agent continually evolve its representations and policies over long, non-stationary interactions without forgetting or collapsing into local optima?</h3>
+                        <p class="q-note">Static offline training remains bounded by human-curated data. Moving closer to general autonomous intelligence requires closed-loop mechanisms for stable, scalable self-improvement.</p>
+                    </div>
+                </li>
+            </ol>
         </section>
 
-        <!-- 工程与复现札记 -->
-        <section>
-            <h2 class="reveal"><span class="num">02</span><span class="zh">工程与复现札记</span><span class="en">Implementation Notes</span></h2>
+        <!-- 学术之外（占位内容：后续按个人真实兴趣直接替换文字即可） -->
+        <section id="beyond">
+            <h2 class="reveal"><span class="num">02</span><span class="zh">学术之外</span><span class="en">Beyond Research</span></h2>
+            <p class="section-lead zh reveal">研究之外的一些日常习惯与兴趣切片。</p>
+            <p class="section-lead en reveal">A few quieter habits and interests outside formal research.</p>
 
-            <div class="project-card reveal">
-                <span class="project-context zh">机制复现</span>
-                <span class="project-context en">Mechanism Analysis</span>
-                <h3 class="project-title zh">人形智能体动态行走策略的纯粹机制复现与剥离实验</h3>
-                <h3 class="project-title en">First-Principles Reproduction of Humanoid Locomotion via DRL</h3>
-                <p class="project-desc zh">出于对底层强化学习动力学耦合机制的探究，使用 PyTorch 从零构建 PPO 训练管线。实验中刻意移除了繁杂而缺乏理论解释的工程试错（Ad-hoc Reward Shaping Tricks），独立验证了核心奖励结构在物理仿真中对步态对称性与能量效率的边界影响。</p>
-                <p class="project-desc en">Driven by curiosity about the underlying coupling between RL optimization and rigid-body dynamics, I built the PPO pipeline from scratch in PyTorch. By deliberately stripping away ad-hoc reward-shaping tricks, this work isolates and verifies the theoretical impact of core objective structures on gait symmetry and energetic efficiency.</p>
-                <a href="https://github.com/elexs126" class="project-link" target="_blank" rel="noopener">
-                    <span class="zh">访问 GitHub 代码库</span><span class="en">Explore on GitHub</span>
-                    <i class="fa-solid fa-arrow-right"></i>
-                </a>
+            <!-- TODO: 替换以下三条为你的真实个人兴趣（中英文同步修改） -->
+            <div class="beyond-list zh">
+                <div class="beyond-row reveal">
+                    <div class="beyond-label">跨学科阅读</div>
+                    <p class="beyond-text">对复杂系统、认知科学、博弈论与科技史保持长期好奇，习惯在不同学科的交叉处观察相似的底层规律。</p>
+                </div>
+                <div class="beyond-row reveal">
+                    <div class="beyond-label">系统与工具</div>
+                    <p class="beyond-text">喜欢打磨本地计算环境与自动化工作流，偏爱结构清晰、边界可控、能够伴随思考长期演进的极简工具。</p>
+                </div>
+                <div class="beyond-row reveal">
+                    <div class="beyond-label">步履与放空</div>
+                    <p class="beyond-text">保持规律的长距离步行或慢跑，把远离屏幕的间隙留给大脑在后台自然消化尚未想透的问题。</p>
+                </div>
             </div>
 
-            <div class="project-card reveal">
-                <span class="project-context zh">架构探索</span>
-                <span class="project-context en">Architectural Probe</span>
-                <h3 class="project-title zh">稀疏奖励环境下的跨序列注意力泛化探索</h3>
-                <h3 class="project-title en">Cross-Sequence Attention for Policy Generalization in Continuous Control</h3>
-                <p class="project-desc zh">尝试将类 Transformer 的跨序列注意力机制引入在线强化学习范式中，用于捕捉长视距物理交互中的隐含动力学特征，并重点考察与记录了策略模型在未见物理测试环境中的零样本泛化表现。</p>
-                <p class="project-desc en">An experimental probe into integrating Transformer-style cross-sequence attention into on-policy RL paradigms—capturing implicit dynamical features over long horizons and evaluating zero-shot policy generalization across unseen physical environments.</p>
-                <a href="https://github.com/elexs126" class="project-link" target="_blank" rel="noopener">
-                    <span class="zh">访问 GitHub 代码库</span><span class="en">Explore on GitHub</span>
-                    <i class="fa-solid fa-arrow-right"></i>
-                </a>
-            </div>
-        </section>
-
-        <!-- 在研工作 -->
-        <section>
-            <h2 class="reveal"><span class="num">03</span><span class="zh">在研工作与学术手稿</span><span class="en">Manuscripts &amp; Ongoing Work</span></h2>
-            <div class="wip-box reveal">
-                <span class="pulse"></span>
-                <div class="zh">目前正围绕全尺寸人形机器人的分层世界模型与全身控制推进理论推演与仿真实验。<br>相关的技术报告与论文预印本将在阶段性验证完成后于此更新。</div>
-                <div class="en">Currently developing theoretical formulations and simulation benchmarks on hierarchical world models and whole-body control.<br>Preprints and technical monographs will be archived here upon completion.</div>
+            <div class="beyond-list en">
+                <div class="beyond-row reveal">
+                    <div class="beyond-label">Reading</div>
+                    <p class="beyond-text">Drawn to complex systems, cognitive science, game theory, and the history of technology—looking for recurring structures across disciplines.</p>
+                </div>
+                <div class="beyond-row reveal">
+                    <div class="beyond-label">Systems &amp; Tools</div>
+                    <p class="beyond-text">Enjoy refining local computing environments and small automation workflows, favoring transparent, minimal tools built to last.</p>
+                </div>
+                <div class="beyond-row reveal">
+                    <div class="beyond-label">Movement &amp; Stillness</div>
+                    <p class="beyond-text">Regular long walks and runs away from screens—leaving room for half-formed ideas to settle quietly in the background.</p>
+                </div>
             </div>
         </section>
+
+        <!-- 过渡到主学术档案 -->
+        <aside class="bridge reveal">
+            <p class="zh">以上是我思考问题的起点与日常切片；具体的项目实现、数学推导笔记与课程背景，详见主学术档案。</p>
+            <p class="en">These notes reflect how I frame problems and spend time outside the lab. For implementations, math notes, and coursework, see my main profile.</p>
+            <a href="index.html" class="bridge-btn">
+                <span class="zh">查看主学术档案</span>
+                <span class="en">Academic Profile</span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </aside>
 
         <footer>
             <div>&copy; 2026 孔维豪 (Kong Weihao)</div>
-            <a href="index.html">
-                <span class="zh">返回主学术档案 →</span>
-                <span class="en">Return to Main Academic Profile →</span>
+            <a href="#">
+                <span class="zh">回到顶部 ↑</span>
+                <span class="en">Back to top ↑</span>
             </a>
         </footer>
     </main>
